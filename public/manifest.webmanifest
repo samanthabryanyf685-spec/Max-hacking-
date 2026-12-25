@@ -1,0 +1,17 @@
+{
+  "name": "MAX HACKING",
+  "short_name": "MAX HACKING",
+  "description": "Security operations and authorized security reviews",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "/shield.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
